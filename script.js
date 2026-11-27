@@ -15845,3 +15845,49 @@ if (
     initializeProviderPhotoUpload();
 
 }
+
+
+// ==================================================
+// LOCALEASE - MOBILE NAVIGATION MENU
+// Added: Hamburger menu open/close functionality
+// Purpose: Toggle mobile navigation links on button click
+// ==================================================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".mobile-menu-toggle");
+    const mainNavigation = document.querySelector(".main-navigation");
+
+    // Stop if this page does not contain the mobile menu
+    if (!menuToggle || !mainNavigation) {
+        return;
+    }
+
+    // Open or close the mobile navigation menu
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mainNavigation.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    // Close the menu after clicking a navigation link
+    mainNavigation.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            mainNavigation.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+
+        });
+
+    });
+
+});
