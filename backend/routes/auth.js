@@ -160,7 +160,7 @@ router.post("/signup/send-otp", async (req, res) => {
         try {
             const smsResult = await sendTextBeeSms(
                 cleanPhone,
-                `Your LocalEase verification code is ${otp}. It expires in 5 minutes. Do not share this code with anyone.`
+                `Your LocalEase code is ${otp}. It expires in 5 minutes. Do not share this code with anyone.`
             );
 
             return res.status(200).json({
