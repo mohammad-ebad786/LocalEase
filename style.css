@@ -55658,3 +55658,24 @@ span:last-child {
         text-align: center;
     }
 }
+
+
+/* FIX: Force all mobile navigation links to remain visible */
+@media (max-width: 700px) {
+    .main-navigation.is-open .nav-link {
+        display: block !important;
+        width: 100%;
+        visibility: visible;
+    }
+
+    .main-navigation.is-open .nav-login-btn {
+        display: flex !important;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .main-navigation.is-open {
+        align-items: stretch;
+        height: auto;
+    }
+}
