@@ -55699,3 +55699,34 @@ span:last-child {
     align-items: center;
     gap: 6px;
 }
+
+
+/* FIX: Provider Applications quick action button */
+.admin-action-card a.admin-action-btn {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+
+    background: #111827;
+    color: #ffffff;
+
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+.admin-action-card a.admin-action-btn:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
