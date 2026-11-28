@@ -55691,3 +55691,11 @@ span:last-child {
         display: none !important;
     }
 }
+
+
+/* FIX: Add spacing between provider count and label */
+.providers-count {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
