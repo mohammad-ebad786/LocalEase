@@ -55660,22 +55660,34 @@ span:last-child {
 }
 
 
-/* FIX: Force all mobile navigation links to remain visible */
+/* FIX: Mobile navigation links and Login button alignment */
 @media (max-width: 700px) {
     .main-navigation.is-open .nav-link {
         display: block !important;
         width: 100%;
         visibility: visible;
+        text-align: left;
     }
 
     .main-navigation.is-open .nav-login-btn {
         display: flex !important;
-        width: 100%;
+        width: fit-content;
+        align-self: flex-end;
         justify-content: center;
+        margin: 4px 0 0 auto;
+        text-align: center;
     }
 
     .main-navigation.is-open {
         align-items: stretch;
         height: auto;
+    }
+}
+
+
+/* FIX: Hide the complete mobile navigation until hamburger is clicked */
+@media (max-width: 700px) {
+    .main-navigation:not(.is-open) {
+        display: none !important;
     }
 }
